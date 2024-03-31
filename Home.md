@@ -20,9 +20,9 @@ e interessados no mercado financeiro.
     <ul>
        <li><p><a href="https://github.com/ggava" target="_blank" >Gabriel de Almeida Gava - 22.121.079-2.</a><p></li>
        <li><a href="https://github.com/guthaluthaa" target="_blank"><p>Gustavo Leite Bueno de Oliveira - 22.121.057-8.<p></a></li>
-       <li><a href="https://github.com/matheus-vsm" target="_blank"><p>Matheus Venanscio Scomparim - 22.121.063-6.<p></a></li>
-       <li><a href="https://github.com/amigodrakea" target="_blank"><p>Guilherme Bizon Jeronymo - 22.121.128-7.<p></a></li>
-       <li><a href="https://github.com/GuiBJ04" target="_blank"><p>Bruno Umeoka Higuti - 22.121.082-6.<p></a></li>
+       <li><a href="https://github.com/matheus-vsm" target="_blank"><p>Matheus Venancio Scomparim - 22.121.063-6.<p></a></li>
+       <li><a href="https://github.com/GuiBJ04" target="_blank"><p>Guilherme Bizon Jeronymo - 22.121.128-7.<p></a></li>
+       <li><a href="https://github.com/amigodrakea" target="_blank"><p>Bruno Umeoka Higuti - 22.121.082-6.<p></a></li>
     </ul>
   </div>
   
