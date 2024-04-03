@@ -34,7 +34,7 @@
 | Atores: | Sistema |
 | Pré-condição:  | Os dados precisam estar atualizados. |
 | Pós-condição:  | Gera a análise de previsões das ações. |
-| Descrição: | O Sistema coleta os novos dados coletados e insere no modelo.  |
+| Descrição: | O Sistema coleta os novos dados e insere no modelo.  |
 ***
 #### Fluxo Principal
 
