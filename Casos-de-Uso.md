@@ -1,5 +1,4 @@
-![Diagrama em branco](https://github.com/matheus-vsm/TCC/assets/65474084/038718fa-c143-4264-8b79-08c8acc4621d)
-
+![Caso de Uso](https://github.com/matheus-vsm/TCC/assets/65474084/6322953d-56ee-4875-ab09-7d0502c17e0f)
 
 <br>
 
