@@ -25,3 +25,29 @@
 
 ***
 <br>
+
+## CSU02 - Analisar os dados
+
+***
+|| Resumo |
+|----------|----------|
+| Atores: | Sistema |
+| Pré-condição:  | Os dados precisam estar atualizados. |
+| Pós-condição:  | Gera a análise de previsões das ações. |
+| Descrição: | O Sistema coleta os novos dados coletados e insere no modelo.  |
+***
+#### Fluxo Principal
+
+    1 - 
+
+
+#### Fluxo Alternativo
+
+1°
+
+    1 - 
+
+***
+<br>
+
+
