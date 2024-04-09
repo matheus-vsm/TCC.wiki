@@ -6,31 +6,12 @@
 
 | Atores | 
 |----------|
-|1º - Sistema: Ator que coleta e analisa os dados. |
-|2º - Usuário: Utiliza as previsões do site.  | 
-|3º - Equipe de Desenvolvimento: Recalibra os modelos de IA e faz a manutenção do site.  | 
+|1º - Usuário: Utiliza as previsões do site.  | 
+|2º - Equipe de Desenvolvimento: Recalibra os modelos de IA e faz a manutenção do site.  | 
 
 
 ***
-<br>
-
 |  | Processo 1 - CSU01 |
-|----------|----------|  
-|Ator: | Sistema |
-|Caso de Uso: | Coletar Dados do Mercado |
-|Descrição: | O sistema coleta automaticamente dados históricos e indicadores de mercado. |
-
-<br>
-
-|  | Processo 2 - CSU02 |
-|----------|----------|  
-|Ator: | Sistema |
-|Caso de Uso: | Analisar os Dados |
-|Descrição: | O sistema analisa a base de dados gerando as previsões. |
-
-<br>
-
-|  | Processo 3 - CSU03 |
 |----------|----------|  
 |Ator: | Equipe de desenvolvimento |
 |Caso de Uso: | Atualizar Modelo |
@@ -38,7 +19,7 @@
 
 <br>
 
-|  | Processo 4 - CSU04 |
+|  | Processo 2 - CSU02 |
 |----------|----------|  
 |Ator: | Equipe de desenvolvimento |
 |Caso de Uso: | Manutenção do Site |
@@ -46,7 +27,7 @@
 
 <br>
 
-|  | Processo 5 - CSU05 |
+|  | Processo 3 - CSU03 |
 |----------|----------|  
 |Ator: | Usuário |
 |Caso de Uso: | Consultar/Monitorar Previsões de Mercado |
