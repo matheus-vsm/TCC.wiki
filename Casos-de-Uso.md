@@ -8,9 +8,14 @@
 | Função: |  |
 | Atores: | Equipe de desenvolvimento |
 | Prioridade:| Alta |
-| Pré-Condição: |  |
-| Pós-Condição: |  |
+| Pré-Condição: | Pelo menos um modelo deve estar descalibrado. |
+| Pós-Condição: | O modelo deve estar fornecendo estimativas probabilísticas confiáveis. |
+***
+#### Fluxo Principal
 
+    1 - Ao verificar que backtest de um dos modelos não está mais batendo com a curva realizada.
+    2 - O ator utiliza de técnicas de recalibração como: Calibração de Platt, Validação Cruzada, etc...
+    3 - Modelo fica calibrado novamente. 
 
 ***
 <br>
@@ -20,8 +25,15 @@
 | Função: |  |
 | Atores: | Equipe de desenvolvimento |
 | Prioridade:| Alta |
-| Pré-Condição: |  |
-| Pós-Condição: |  |
+| Pré-Condição: | Encontrar um bug no site. |
+| Pós-Condição: | Bug corrigido. |
+***
+#### Fluxo Principal
+
+    1 - Algum bug é reportado.
+    2 - O ator analisa o caso e monta um planejamento para corrigi-lo.
+    3 - O ator corrige o problema.
+    4 - Site é atualizado com a correção
 
 ***
 <br>
@@ -31,9 +43,14 @@
 | Função: | |
 | Atores: | Usuário |
 | Prioridade:| Alta |
-| Pré-Condição: | |
-| Pós-Condição: |  |
+| Pré-Condição: | Usuário necessitar da consulta de algum ativo. |
+| Pós-Condição: | Usuário conseguir realizar a consulta desejada. |
+***
+#### Fluxo Principal
 
+    1 - O ator realiza o login/cadastro no site.
+    2 - O ator faz a procura do ativo que deseja.
+    3 - Ao encontrar, o ator consulta a previsão.
 
    
 ***
