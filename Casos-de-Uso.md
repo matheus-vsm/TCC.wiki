@@ -5,7 +5,7 @@
 
 | Identificação | CSU01 - Atualizar Modelo |
 |-------------|-------------|
-| Função: |  |
+| Função: | O ator deve reajustar todos os modelos que não estão calibrados. |
 | Atores: | Equipe de desenvolvimento |
 | Prioridade:| Alta |
 | Pré-Condição: | Pelo menos um modelo deve estar descalibrado. |
@@ -22,7 +22,7 @@
 
 | Identificação | CSU02 - Manutenção do Site |
 |-------------|-------------|
-| Função: |  |
+| Função: | A equipe de desenvolvimento corrige os bugs encontrados no site. |
 | Atores: | Equipe de desenvolvimento |
 | Prioridade:| Alta |
 | Pré-Condição: | Encontrar um bug no site. |
@@ -40,7 +40,7 @@
 
 | Identificação | CSU03 - Consultar/Monitorar Previsões |
 |-------------|-------------|
-| Função: | |
+| Função: | O ator consulta ou monitora a previsão do ativo. |
 | Atores: | Usuário |
 | Prioridade:| Alta |
 | Pré-Condição: | Usuário necessitar da consulta de algum ativo. |
