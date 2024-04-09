@@ -10,7 +10,7 @@
 | Prioridade:| Alta |
 | Pré-Condição: | Pelo menos um modelo deve estar descalibrado. |
 | Pós-Condição: | O modelo deve estar fornecendo estimativas probabilísticas confiáveis. |
-***
+
 #### Fluxo Principal
 
     1 - Ao verificar que backtest de um dos modelos não está mais batendo com a curva realizada.
@@ -27,7 +27,7 @@
 | Prioridade:| Alta |
 | Pré-Condição: | Encontrar um bug no site. |
 | Pós-Condição: | Bug corrigido. |
-***
+
 #### Fluxo Principal
 
     1 - Algum bug é reportado.
@@ -45,7 +45,7 @@
 | Prioridade:| Alta |
 | Pré-Condição: | Usuário necessitar da consulta de algum ativo. |
 | Pós-Condição: | Usuário conseguir realizar a consulta desejada. |
-***
+
 #### Fluxo Principal
 
     1 - O ator realiza o login/cadastro no site.
