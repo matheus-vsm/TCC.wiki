@@ -1,100 +1,85 @@
 ![Diagrama de Classe (1)](https://github.com/matheus-vsm/TCC/assets/65474084/4f6c8a3b-644e-445d-bede-5b90d3c52370)
 
-## Especificação das Classes
-<br>
-## Classes do Sistema
+# Especificação das Classes
 
-### Classe: Pessoa
-#### Atributos
-| Atributo        | Tipo   | Descrição                          |
-|-----------------|--------|------------------------------------|
-| nome            | String | Nome completo da pessoa.           |
-| email           | String | Endereço de e-mail da pessoa.      |
-| cpf             | String | Número do CPF da pessoa.           |
-| dataNascimento  | Date   | Data de nascimento da pessoa.      |
 
-### Classe: Usuário (Herda de Pessoa)
-#### Atributos
-| Atributo        | Tipo   | Descrição                              |
-|-----------------|--------|----------------------------------------|
-| idUsuario       | String | Identificador único do usuário.        |
+### Pessoa
+| Tipo       | Nome            | Descrição                          |
+|------------|-----------------|------------------------------------|
+| Atributo   | nome            | Nome completo da pessoa.           |
+| Atributo   | email           | Endereço de e-mail da pessoa.      |
+| Atributo   | cpf             | Número do CPF da pessoa.           |
+| Atributo   | dataNascimento  | Data de nascimento da pessoa.      |
 
-#### Métodos
-| Método              | Descrição                                   |
-|---------------------|---------------------------------------------|
-| realizarLogin()     | Autentica o usuário no sistema.             |
-| realizarCadastro()  | Registra um novo usuário no sistema.        |
-| consultarSite()     | Visualiza informações no site.              |
-| enviarFeedback()    | Envio de feedback pelo usuário.             |
+---
 
-### Classe: Desenvolvedor (Herda de Pessoa)
-#### Atributos
-| Atributo        | Tipo   | Descrição                          |
-|-----------------|--------|------------------------------------|
-| idFuncionario   | String | Identificador único do funcionário.|
+### Usuário
+| Tipo       | Nome              | Descrição                              |
+|------------|-------------------|----------------------------------------|
+| Atributo   | idUsuario         | Identificador único do usuário.        |
+| Método     | realizarLogin()   | Autentica o usuário no sistema.        |
+| Método     | realizarCadastro()| Registra um novo usuário no sistema.   |
+| Método     | consultarSite()   | Visualiza informações no site.         |
+| Método     | enviarFeedback()  | Envio de feedback pelo usuário.        |
 
-#### Métodos
-| Método              | Descrição                                   |
-|---------------------|---------------------------------------------|
-| corrigirBugsSite()  | Corrige falhas no site.                     |
-| calibrarModelo()    | Ajusta e otimiza modelos de previsão.       |
-| validarModelo()     | Avalia a acurácia dos modelos.              |
-| obterFeedbackSite() | Coleta feedback para melhorias.             |
+---
 
-### Classe: Site
-#### Atributos
-| Atributo        | Tipo   | Descrição                                |
-|-----------------|--------|------------------------------------------|
-| versao          | float  | Versão atual do site.                    |
-| url             | String | URL do site.                             |
-| feedback        | String | Feedbacks recebidos.                     |
+### Desenvolvedor
+| Tipo       | Nome                | Descrição                                   |
+|------------|---------------------|---------------------------------------------|
+| Atributo   | idFuncionario       | Identificador único do funcionário.         |
+| Método     | corrigirBugsSite()  | Corrige falhas no site.                      |
+| Método     | calibrarModelo()    | Ajusta e otimiza modelos de previsão.        |
+| Método     | validarModelo()     | Avalia a acurácia dos modelos.               |
+| Método     | obterFeedbackSite() | Coleta feedback para melhorias no site.      |
 
-### Classe: Modelo
-#### Atributos
-| Atributo        | Tipo   | Descrição                                |
-|-----------------|--------|------------------------------------------|
-| versao          | float  | Versão do modelo de previsão.            |
+---
 
-#### Métodos
-| Método                 | Descrição                                |
-|------------------------|------------------------------------------|
-| treinarModelo()        | Treina o modelo com dados de mercado.    |
-| retornaClassificacao() | Retorna a classificação do modelo.       |
+### Site
+| Tipo       | Nome          | Descrição                                |
+|------------|---------------|------------------------------------------|
+| Atributo   | versao        | Versão atual do site.                    |
+| Atributo   | url           | URL do site.                             |
+| Atributo   | feedback      | Feedbacks recebidos.                     |
 
-### Classe: Classificação
-#### Atributos
-| Atributo           | Tipo   | Descrição                            |
-|--------------------|--------|--------------------------------------|
-| data               | Date   | Data da classificação.               |
-| tipoClassificacao  | String | Tipo de classificação realizada.     |
-| ativoRelacionado   | String | Ativo financeiro associado.          |
+---
 
-#### Métodos
-| Método                 | Descrição                            |
-|------------------------|--------------------------------------|
-| retornaClassificacao() | Retorna a classificação.             |
+### Modelo
+| Tipo       | Nome                | Descrição                                |
+|------------|---------------------|------------------------------------------|
+| Atributo   | versao              | Versão do modelo de previsão.            |
+| Método     | treinarModelo()     | Treina o modelo com dados de mercado.    |
+| Método     | retornaClassificacao() | Retorna a classificação do modelo.   |
 
-### Classe: Dados
-#### Atributos
-| Atributo           | Tipo   | Descrição                            |
-|--------------------|--------|--------------------------------------|
-| data               | Date   | Data da coleta dos dados.            |
-| valorMercado       | float  | Valor de mercado do ativo.           |
-| volume             | int    | Volume de negociações do ativo.      |
-| ativoRelacionado   | String | Ativo financeiro vinculado aos dados.|
+---
 
-#### Métodos
-| Método            | Descrição                               |
-|-------------------|-----------------------------------------|
-| obterDados()      | Capta novos dados do mercado.           |
-| tratarDados()     | Processa os dados coletados.            |
-| armazenarDados()  | Salva os dados para referência futura.  |
+### Classificação
+| Tipo       | Nome                  | Descrição                            |
+|------------|-----------------------|--------------------------------------|
+| Atributo   | data                  | Data da classificação.               |
+| Atributo   | tipoClassificacao     | Tipo de classificação realizada.     |
+| Atributo   | ativoRelacionado      | Ativo financeiro associado.          |
+| Método     | retornaClassificacao()| Retorna a classificação.             |
 
-### Classe: Feedback do Usuário
-#### Atributos
-| Atributo           | Tipo   | Descrição                            |
-|--------------------|--------|--------------------------------------|
-| id                 | String | Identificador único do feedback.     |
-| comentario         | String | Comentário do usuário.               |
-| idUsuario          | String | Usuário que enviou o feedback.       |
-| dataFeedback       | Date   | Data em que o feedback foi enviado.  |
+---
+
+### Dados
+| Tipo       | Nome              | Descrição                              |
+|------------|-------------------|----------------------------------------|
+| Atributo   | data              | Data da coleta dos dados.              |
+| Atributo   | valorMercado      | Valor de mercado do ativo.             |
+| Atributo   | volume            | Volume de negociações do ativo.        |
+| Atributo   | ativoRelacionado  | Ativo financeiro vinculado aos dados.  |
+| Método     | obterDados()      | Capta novos dados do mercado.          |
+| Método     | tratarDados()     | Processa os dados coletados.           |
+| Método     | armazenarDados()  | Armazena os dados que alimentam o modelo. |
+
+---
+
+### Feedback do Usuário
+| Tipo       | Nome            | Descrição                              |
+|------------|-----------------|----------------------------------------|
+| Atributo   | id              | Identificador único do feedback.       |
+| Atributo   | comentario      | Comentário do usuário.                 |
+| Atributo   | idUsuario       | Usuário que enviou o feedback.         |
+| Atributo   | dataFeedback    | Data em que o feedback foi enviado.    |
