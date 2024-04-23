@@ -1,4 +1,4 @@
-![Diagrama de Classe (1)](https://github.com/matheus-vsm/TCC/assets/65474084/4f6c8a3b-644e-445d-bede-5b90d3c52370)
+![Diagrama de Classe](https://github.com/matheus-vsm/TCC/assets/65474084/69666526-e9dd-4ce3-b4e0-bcffa4355002)
 
 # Especificação das Classes
 
