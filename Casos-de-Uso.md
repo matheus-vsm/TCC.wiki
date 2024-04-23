@@ -6,7 +6,7 @@
 | Identificação | CSU01 - Atualizar Modelo |
 |-------------|-------------|
 | Função: | O ator deve reajustar todos os modelos que não estão calibrados. |
-| Atores: | Equipe de desenvolvimento |
+| Atores: | Desenvolvedor |
 | Prioridade:| Alta |
 | Pré-Condição: | Pelo menos um modelo deve estar descalibrado. |
 | Pós-Condição: | O modelo deve estar fornecendo estimativas probabilísticas confiáveis. |
@@ -22,8 +22,8 @@
 
 | Identificação | CSU02 - Manutenção do Site |
 |-------------|-------------|
-| Função: | A equipe de desenvolvimento corrige os bugs encontrados no site. |
-| Atores: | Equipe de desenvolvimento |
+| Função: | O ator corrige os bugs encontrados no site. |
+| Atores: | Desenvolvedor |
 | Prioridade:| Alta |
 | Pré-Condição: | Encontrar um bug no site. |
 | Pós-Condição: | Bug corrigido. |
@@ -52,6 +52,36 @@
     2 - O ator faz a procura do ativo que deseja.
     3 - Ao encontrar, o ator consulta a previsão.
 
+   
+***
+<br>
+
+| Identificação | CSU04 - Realizar Feedback |
+|-------------|-------------|
+| Função: | O ator realiza o feedback na site. |
+| Atores: | Usuário |
+| Prioridade:| Alta |
+| Pré-Condição: | Necessário utilizar a site. |
+| Pós-Condição: | Conseguir realizar o feedback. |
+
+#### Fluxo Principal
+
+    1 - 
+   
+***
+<br>
+
+| Identificação | CSU05 - Obtém Feedback |
+|-------------|-------------|
+| Função: | O ator realiza o feedback na site. |
+| Atores: | Desenvolvedor |
+| Prioridade:| Alta |
+| Pré-Condição: | O Desenvolvedor receber uma notificação de feedback. |
+| Pós-Condição: | Visualizar e analisar o feedback. |
+
+#### Fluxo Principal
+
+    1 - 
    
 ***
 <br>
