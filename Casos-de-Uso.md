@@ -1,4 +1,4 @@
-![Casos de Uso](https://github.com/matheus-vsm/TCC/assets/65474084/b0cf516b-5d99-4028-8aaf-70f243472526)
+![Casos de Uso](https://github.com/matheus-vsm/TCC/assets/65474084/ee21e376-9078-43e0-bc35-6f78b7023fa7)
 
 ## Especificação Dos Casos de Usos
 <br>
